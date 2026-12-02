@@ -6,22 +6,22 @@
 
 ## Latest snapshot
 
-**Week 2026-W49** (updated 2026-12-01)
+**Week 2026-W49** (updated 2026-12-02)
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 203 | 120 | 619 | 215 | 124 |
-| all time | 3856 | — | 4284 | — | 124 |
+| last 14 days | 209 | 127 | 744 | 209 | 124 |
+| all time | 3871 | — | 4462 | — | 124 |
 
-Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **250**
+Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **254**
 
-App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **10**
+App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **15**
 
 | Installer | Downloads |
 |---|---|
-| `ENZO-1.7.0-full-theme-setup.exe` | 5 |
-| `ENZO-1.7.0-less-theme-setup.exe` | 3 |
-| `ENZO-1.7.0-macOS-arm64.dmg` | 2 |
+| `ENZO-1.7.0-full-theme-setup.exe` | 8 |
+| `ENZO-1.7.0-less-theme-setup.exe` | 4 |
+| `ENZO-1.7.0-macOS-arm64.dmg` | 3 |
 
 One download is one fetch of one installer file — the same
 person can download both the macOS and the Windows build.
@@ -33,6 +33,7 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 
 | Day | Views | Unique | Clones | Unique |
 |---|---|---|---|---|
+| 2026-12-01 | 15 | 14 | 178 | 24 |
 | 2026-11-30 | 20 | 12 | 20 | 15 |
 | 2026-11-29 | 6 | 6 | 30 | 16 |
 | 2026-11-28 | 18 | 5 | 38 | 23 |
@@ -46,19 +47,17 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 | 2026-11-20 | 41 | 30 | 67 | 26 |
 | 2026-11-19 | 4 | 4 | 70 | 26 |
 | 2026-11-18 | 14 | 12 | 29 | 13 |
-| 2026-11-17 | 9 | 8 | 53 | 30 |
 
 ### Top referrers (last 14 days)
 
 | Source | Views | Unique |
 |---|---|---|
-| github.com | 30 | 27 |
+| github.com | 33 | 30 |
 | reddit.com | 13 | 11 |
 | com.reddit.frontpage | 5 | 5 |
-| felladrin-awesome-ai-web-search.static.hf.space | 4 | 4 |
+| Google | 3 | 3 |
+| felladrin-awesome-ai-web-search.static.hf.space | 3 | 3 |
 | Bing | 1 | 1 |
-| DuckDuckGo | 1 | 1 |
-| Google | 1 | 1 |
 | i.pixcat.cn | 1 | 1 |
 | old.reddit.com | 1 | 1 |
 | search.brave.com | 1 | 1 |
