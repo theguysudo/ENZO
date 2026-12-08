@@ -6,12 +6,12 @@
 
 ## Latest snapshot
 
-**Week 2026-W50** (updated 2026-12-07)
+**Week 2026-W50** (updated 2026-12-08)
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 194 | 98 | 832 | 228 | 127 |
-| all time | 3949 | — | 4781 | — | 127 |
+| last 14 days | 194 | 98 | 832 | 228 | 126 |
+| all time | 3949 | — | 4781 | — | 126 |
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **303**
 
