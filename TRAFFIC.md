@@ -6,7 +6,7 @@
 
 ## Latest snapshot
 
-**Week 2026-W50** (updated 2026-12-13)
+**Week 2026-W51** (updated 2026-12-14)
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
@@ -15,13 +15,13 @@
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **308**
 
-App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **25**
+App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **26**
 
 | Installer | Downloads |
 |---|---|
 | `ENZO-1.7.0-full-theme-setup.exe` | 12 |
 | `ENZO-1.7.0-less-theme-setup.exe` | 7 |
-| `ENZO-1.7.0-macOS-arm64.dmg` | 6 |
+| `ENZO-1.7.0-macOS-arm64.dmg` | 7 |
 
 One download is one fetch of one installer file — the same
 person can download both the macOS and the Windows build.
