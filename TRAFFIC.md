@@ -13,13 +13,13 @@
 | last 14 days | 157 | 81 | 734 | 303 | 126 |
 | all time | 4028 | — | 5196 | — | 126 |
 
-Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **310**
+Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **318**
 
-App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **30**
+App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **31**
 
 | Installer | Downloads |
 |---|---|
-| `ENZO-1.7.0-full-theme-setup.exe` | 16 |
+| `ENZO-1.7.0-full-theme-setup.exe` | 17 |
 | `ENZO-1.7.0-less-theme-setup.exe` | 7 |
 | `ENZO-1.7.0-macOS-arm64.dmg` | 7 |
 
