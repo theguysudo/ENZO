@@ -13,14 +13,14 @@
 | last 14 days | 130 | 75 | 683 | 305 | 126 |
 | all time | 4048 | — | 5264 | — | 126 |
 
-Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **324**
+Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **328**
 
-App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **31**
+App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **34**
 
 | Installer | Downloads |
 |---|---|
-| `ENZO-1.7.0-full-theme-setup.exe` | 17 |
-| `ENZO-1.7.0-less-theme-setup.exe` | 7 |
+| `ENZO-1.7.0-full-theme-setup.exe` | 19 |
+| `ENZO-1.7.0-less-theme-setup.exe` | 8 |
 | `ENZO-1.7.0-macOS-arm64.dmg` | 7 |
 
 One download is one fetch of one installer file — the same
