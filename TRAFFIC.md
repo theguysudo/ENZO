@@ -13,7 +13,7 @@
 | last 14 days | 119 | 62 | 619 | 287 | 127 |
 | all time | 4096 | — | 5488 | — | 127 |
 
-Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **344**
+Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **350**
 
 App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **37**
 
