@@ -10,10 +10,10 @@
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 119 | 62 | 619 | 287 | 127 |
-| all time | 4096 | — | 5488 | — | 127 |
+| last 14 days | 128 | 64 | 696 | 326 | 127 |
+| all time | 4110 | — | 5619 | — | 127 |
 
-Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **356**
+Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **362**
 
 App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **37**
 
@@ -33,6 +33,8 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 
 | Day | Views | Unique | Clones | Unique |
 |---|---|---|---|---|
+| 2026-12-24 | 9 | 5 | 87 | 45 |
+| 2026-12-23 | 5 | 5 | 44 | 28 |
 | 2026-12-22 | 8 | 8 | 65 | 37 |
 | 2026-12-21 | 10 | 8 | 48 | 24 |
 | 2026-12-20 | 9 | 8 | 33 | 13 |
@@ -45,16 +47,14 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 | 2026-12-13 | 7 | 4 | 127 | 66 |
 | 2026-12-12 | 13 | 8 | 34 | 22 |
 | 2026-12-11 | 13 | 9 | 31 | 23 |
-| 2026-12-10 | 2 | 2 | 23 | 15 |
-| 2026-12-09 | 3 | 3 | 31 | 20 |
 
 ### Top referrers (last 14 days)
 
 | Source | Views | Unique |
 |---|---|---|
-| felladrin-awesome-ai-web-search.static.hf.space | 17 | 16 |
 | github.com | 16 | 15 |
-| Google | 5 | 4 |
+| felladrin-awesome-ai-web-search.static.hf.space | 15 | 14 |
+| Google | 4 | 3 |
 | reddit.com | 2 | 2 |
 | claudecodeagents.com | 1 | 1 |
 | com.reddit.frontpage | 1 | 1 |
