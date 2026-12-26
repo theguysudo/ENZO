@@ -6,7 +6,7 @@
 
 ## Latest snapshot
 
-**Week 2026-W52** (updated 2026-12-25)
+**Week 2026-W52** (updated 2026-12-26)
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
