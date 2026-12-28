@@ -10,8 +10,8 @@
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 133 | 70 | 774 | 321 | 127 |
-| all time | 4148 | — | 5889 | — | 127 |
+| last 14 days | 133 | 70 | 774 | 321 | 128 |
+| all time | 4148 | — | 5889 | — | 128 |
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **388**
 
