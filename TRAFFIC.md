@@ -10,8 +10,8 @@
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 125 | 67 | 743 | 333 | 127 |
-| all time | 4133 | — | 5731 | — | 127 |
+| last 14 days | 133 | 70 | 774 | 321 | 127 |
+| all time | 4148 | — | 5889 | — | 127 |
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **388**
 
@@ -33,6 +33,7 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 
 | Day | Views | Unique | Clones | Unique |
 |---|---|---|---|---|
+| 2026-12-27 | 15 | 8 | 158 | 66 |
 | 2026-12-26 | 12 | 10 | 65 | 34 |
 | 2026-12-25 | 11 | 10 | 47 | 31 |
 | 2026-12-24 | 9 | 5 | 87 | 45 |
@@ -46,16 +47,15 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 | 2026-12-16 | 8 | 8 | 42 | 22 |
 | 2026-12-15 | 7 | 3 | 28 | 20 |
 | 2026-12-14 | 6 | 3 | 53 | 17 |
-| 2026-12-13 | 7 | 4 | 127 | 66 |
 
 ### Top referrers (last 14 days)
 
 | Source | Views | Unique |
 |---|---|---|
 | github.com | 20 | 19 |
-| felladrin-awesome-ai-web-search.static.hf.space | 11 | 11 |
+| felladrin-awesome-ai-web-search.static.hf.space | 12 | 12 |
+| reddit.com | 3 | 3 |
 | Google | 2 | 2 |
-| reddit.com | 2 | 2 |
 | DuckDuckGo | 1 | 1 |
 | com.reddit.frontpage | 1 | 1 |
 
