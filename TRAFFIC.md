@@ -6,7 +6,7 @@
 
 ## Latest snapshot
 
-**Week 2026-W53** (updated 2026-12-28)
+**Week 2026-W53** (updated 2026-12-29)
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
@@ -15,11 +15,11 @@
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **388**
 
-App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **39**
+App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **41**
 
 | Installer | Downloads |
 |---|---|
-| `ENZO-1.7.0-full-theme-setup.exe` | 21 |
+| `ENZO-1.7.0-full-theme-setup.exe` | 23 |
 | `ENZO-1.7.0-less-theme-setup.exe` | 10 |
 | `ENZO-1.7.0-macOS-arm64.dmg` | 8 |
 
