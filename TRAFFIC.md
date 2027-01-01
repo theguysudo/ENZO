@@ -10,17 +10,17 @@
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 151 | 82 | 974 | 408 | 129 |
-| all time | 4187 | — | 6212 | — | 129 |
+| last 14 days | 145 | 81 | 1099 | 438 | 129 |
+| all time | 4193 | — | 6363 | — | 129 |
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **419**
 
-App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **47**
+App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **49**
 
 | Installer | Downloads |
 |---|---|
-| `ENZO-1.7.0-full-theme-setup.exe` | 24 |
-| `ENZO-1.7.0-macOS-arm64.dmg` | 12 |
+| `ENZO-1.7.0-full-theme-setup.exe` | 25 |
+| `ENZO-1.7.0-macOS-arm64.dmg` | 13 |
 | `ENZO-1.7.0-less-theme-setup.exe` | 11 |
 
 One download is one fetch of one installer file — the same
@@ -33,6 +33,7 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 
 | Day | Views | Unique | Clones | Unique |
 |---|---|---|---|---|
+| 2026-12-31 | 6 | 5 | 151 | 53 |
 | 2026-12-30 | 13 | 9 | 113 | 76 |
 | 2026-12-29 | 8 | 7 | 98 | 49 |
 | 2026-12-28 | 18 | 12 | 112 | 49 |
@@ -46,15 +47,14 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 | 2026-12-20 | 9 | 8 | 33 | 13 |
 | 2026-12-19 | 12 | 7 | 49 | 20 |
 | 2026-12-18 | 9 | 6 | 29 | 18 |
-| 2026-12-17 | 12 | 8 | 26 | 15 |
 
 ### Top referrers (last 14 days)
 
 | Source | Views | Unique |
 |---|---|---|
-| github.com | 24 | 22 |
-| felladrin-awesome-ai-web-search.static.hf.space | 8 | 8 |
-| Google | 3 | 3 |
+| github.com | 23 | 21 |
+| felladrin-awesome-ai-web-search.static.hf.space | 7 | 7 |
+| Google | 5 | 5 |
 | 996.ninja | 1 | 1 |
 | Bing | 1 | 1 |
 | DuckDuckGo | 1 | 1 |
