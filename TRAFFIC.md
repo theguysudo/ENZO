@@ -6,14 +6,14 @@
 
 ## Latest snapshot
 
-**Week 2027-W53** (updated 2027-01-01)
+**Week 2027-W53** (updated 2027-01-02)
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
 | last 14 days | 145 | 81 | 1099 | 438 | 129 |
 | all time | 4193 | — | 6363 | — | 129 |
 
-Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **420**
+Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **422**
 
 App downloads (the .dmg / .exe installers on the [releases page](https://github.com/theguysudo/ENZO/releases)): **49**
 
