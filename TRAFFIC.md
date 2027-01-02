@@ -10,8 +10,8 @@
 
 | Snapshot | Views | Unique visitors | Clones | Unique cloners | Stars |
 |---|---|---|---|---|---|
-| last 14 days | 145 | 81 | 1099 | 438 | 129 |
-| all time | 4193 | — | 6363 | — | 129 |
+| last 14 days | 148 | 82 | 1164 | 468 | 129 |
+| all time | 4205 | — | 6457 | — | 129 |
 
 Docker pulls ([ghcr.io/theguysudo/enzo](https://github.com/theguysudo/ENZO/pkgs/container/enzo)): **422**
 
@@ -33,6 +33,7 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 
 | Day | Views | Unique | Clones | Unique |
 |---|---|---|---|---|
+| 2027-01-01 | 12 | 7 | 94 | 63 |
 | 2026-12-31 | 6 | 5 | 151 | 53 |
 | 2026-12-30 | 13 | 9 | 113 | 76 |
 | 2026-12-29 | 8 | 7 | 98 | 49 |
@@ -46,7 +47,6 @@ after GitHub's 14-day window slides past them. Unique counts are windowed
 | 2026-12-21 | 10 | 8 | 48 | 24 |
 | 2026-12-20 | 9 | 8 | 33 | 13 |
 | 2026-12-19 | 12 | 7 | 49 | 20 |
-| 2026-12-18 | 9 | 6 | 29 | 18 |
 
 ### Top referrers (last 14 days)
 
